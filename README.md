@@ -16,6 +16,10 @@ AgentDebug is a framework for understanding, detecting, and recovering from LLM 
 2. **AgentErrorBench**: Annotated failure trajectories from ALFWorld, GAIA, and WebShop environments.
 3. **AgentDebug Framework**: A two-stage debugging pipeline that isolates root-cause failures and provides corrective feedback.
 
+The Method Now and other Agentic Debugging Method is support at:
+
+**AgentDebugX** [![Code](https://img.shields.io/badge/AgentDebugX-red.svg)](https://github.com/AgentDebugX/AgentDebugX)
+
 ## Installation
 
 ```bash
